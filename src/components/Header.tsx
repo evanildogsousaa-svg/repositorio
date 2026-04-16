@@ -16,7 +16,7 @@ export default function Header({ darkMode, onToggleDark }: HeaderProps) {
         <div className="flex items-center gap-2">
           <Code2 size={24} className="text-red-700" />
           <span className={`font-bold text-lg tracking-tight ${darkMode ? 'text-white' : 'text-gray-900'}`}>
-            Evanildo<span className="text-red-700">.</span>
+            Evanildo Sousa<span className="text-red-700">.</span>
           </span>
         </div>
 
